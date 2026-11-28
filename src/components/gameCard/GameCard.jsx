@@ -12,6 +12,7 @@ export default async function GameCard({
 	positives,
 	negatives,
 	imgSrc,
+	notes,
 	...props
 }) {
 	return (
@@ -19,6 +20,12 @@ export default async function GameCard({
 			<Typography level="h2" sx={{ mb: 1 }}>
 				{rank}. {gameName}
 			</Typography>
+
+			{notes && (
+				<Typography sx={{ mb: 2 }}>
+					<i>{notes}</i>
+				</Typography>
+			)}
 
 			<Stack
 				direction={{ xs: 'column', sm: 'row' }}
