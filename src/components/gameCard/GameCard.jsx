@@ -49,7 +49,7 @@ export default async function GameCard({
 								color="success"
 								startDecorator={<Plus style={{ marginRight: 4 }} />}
 							>
-								{positive}
+								<span>{positive}</span>
 							</Typography>
 						))}
 					{negatives &&
@@ -60,7 +60,7 @@ export default async function GameCard({
 								color="danger"
 								startDecorator={<Minus style={{ marginRight: 4 }} />}
 							>
-								{negative}
+								<span>{negative}</span>
 							</Typography>
 						))}
 				</Stack>
