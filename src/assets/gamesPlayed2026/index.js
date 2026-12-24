@@ -22,7 +22,9 @@ import factorio from './factorio.jpg';
 import hitman from './hitman.jpg';
 import fillUpTheHole from './fillUpTheHole.jpg';
 import passant from './passant.jpg';
-import kingdomsOfTheDump from './kingdomsOfTheDump.jpg';
+import goldenSun from './goldenSun.jpg';
+import kdl from './kdl.jpg';
+import ka from './ka.jpg';
 import boltgun from './boltgun.jpg';
 import prodeus from './prodeus.jpg';
 import bluePrince from './bluePrince.jpg';
@@ -34,6 +36,7 @@ import weLoveKatamari from './weLoveKatamari.jpg';
 import ootRemake from './ootRemake.jpg';
 import kss from './kss.jpg';
 import luigisMansion from './luigisMansion.jpg';
+import chibiRobo from './chibiRobo.jpg';
 
 module.exports = {
 	nineSols,
@@ -60,7 +63,9 @@ module.exports = {
 	hitman,
 	fillUpTheHole,
 	passant,
-	kingdomsOfTheDump,
+	goldenSun,
+	kdl,
+	ka,
 	boltgun,
 	prodeus,
 	bluePrince,
@@ -72,4 +77,5 @@ module.exports = {
 	ootRemake,
 	kss,
 	luigisMansion,
+	chibiRobo,
 };

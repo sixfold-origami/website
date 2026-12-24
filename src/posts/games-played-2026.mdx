@@ -31,7 +31,7 @@ import {
 	hitman,
 	fillUpTheHole,
 	passant,
-	kingdomsOfTheDump,
+	goldenSun,
 	boltgun,
 	prodeus,
 	bluePrince,
@@ -43,6 +43,9 @@ import {
 	ootRemake,
 	kss,
 	luigisMansion,
+	chibiRobo,
+	kdl,
+	ka,
 } from '@/assets/gamesPlayed2026';
 
 import GameCard from '@/components/gameCard/GameCard';
@@ -242,7 +245,7 @@ And... on with the rest of the list
 <GameCard
 	rank="?"
 	gameName="Riichi Mahjong"
-	positives={["That's my secret cap. I'm always single tile yorking it."]}
+	positives={[<>"Allow me to show you the true meaning of riichi." <i>Immediately deals in</i></>]}
 	negatives={["Wait, so fu always rounds to the nearest 10, unless it's chiitoitsu in which case... Huh?"]}
 	notes="I'm using the image for MahjongSoul here, but I also played on other clients, and in person."
 	imgSrc={riichi}
@@ -304,6 +307,26 @@ And... on with the rest of the list
 
 <GameCard
 	rank="?"
+	gameName="Kirby's Dream Land"
+	positives={["Kirby's debut! It's amazing how much charm they pack into this little GameBoy game."]}
+	negatives={["It's very short and it really doesn't have much going on"]}
+	imgSrc={kdl}
+	width={1920}
+	height={1080}
+/>
+
+<GameCard
+	rank="?"
+	gameName="Kirby's Adventure"
+	positives={["This is the first game where kirby actually gets his copy ability and it's pretty fun!"]}
+	negatives={["Doesn't stand out much compared to later entries in the series"]}
+	imgSrc={ka}
+	width={1920}
+	height={1080}
+/>
+
+<GameCard
+	rank="?"
 	gameName="Fill Up The Hole"
 	positives={["It's a cute, little, relaxed, incremental game"]}
 	negatives={["There is a new one of these every month"]}
@@ -314,12 +337,62 @@ And... on with the rest of the list
 
 <GameCard
 	rank="?"
+	gameName="Factorio: Space Age"
+	positives={["The space platforms reminded me of the fun parts of seablock, and every planet has unique challenges to work with/around"]}
+	negatives={["More factorio.... hhhhuuuughgfhghhg"]}
+	imgSrc={factorio}
+	width={460}
+	height={215}
+/>
+
+<GameCard
+	rank="?"
+	gameName="Blue Prince"
+	positives={["The puzzles are very good. It's like Myst except it's fun."]}
+	negatives={["I wasn't invested in the plot/characters, so I wasn't really motivated to solve more puzzles"]}
+	imgSrc={bluePrince}
+	width={460}
+	height={215}
+/>
+
+<GameCard
+	rank="?"
+	gameName="Everything is Crab"
+	positives={["Great hook, and it's lovely to watch your critter evolve into a little Kronenburg monster"]}
+	negatives={["Low build varity limits replayability, and the central crab mechanic is kinda half-baked"]}
+	imgSrc={everythingIsCrab}
+	width={460}
+	height={215}
+/>
+
+<GameCard
+	rank="?"
+	gameName="Blue Prince"
+	positives={["The puzzles are very good. It's like Myst except it's fun."]}
+	negatives={["I wasn't invested in the plot/characters, so I wasn't really motivated to solve more puzzles"]}
+	imgSrc={bluePrince}
+	width={460}
+	height={215}
+/>
+
+<GameCard
+	rank="?"
 	gameName="Kirby Super Star"
-	positives={["Each subgame is just long enough to be satisfying without overstaying its welcome"]}
+	positives={["Genuinely good. Each subgame is just long enough to be satisfying without overstaying its welcome."]}
 	negatives={["I played KSSU on my DS as a kid and it's just not as fun the second time around"]}
 	imgSrc={kss}
 	width={1000}
 	height={663}
+/>
+
+<GameCard
+	rank="?"
+	gameName="Golden Sun"
+	positives={[<>Shockingly pretty for a GBA game, and the djinn system is <i>really</i> cool</>]}
+	negatives={["This year I learned a valuable lesson. I don't actually like playing JRPGs."]}
+	imgSrc={goldenSun}
+	width={1000}
+	height={500}
 />
 
 <GameCard
@@ -330,6 +403,16 @@ And... on with the rest of the list
 	imgSrc={hitman}
 	width={460}
 	height={215}
+/>
+
+<GameCard
+	rank={3}
+	gameName="Chibi-Robo"
+	positives={[<>It's <i>adorable</i></>]}
+	negatives={["There's nothing specifically wrong with it, it just doesn't quite crack the two above it"]}
+	imgSrc={chibiRobo}
+	width={1800}
+	height={900}
 />
 
 <GameCard
@@ -350,7 +433,7 @@ And... on with the rest of the list
 	gameName="Luigi's Mansion"
 	positives={[
 		"They really get a lot of mileage out of vacuum based gameplay",
-		"Luigi has so much character and charm <3",
+		"Luigi has so much character and expression",
 		"A delightful little puzzle exploration experience",
 	]}
 	imgSrc={luigisMansion}
@@ -358,15 +441,7 @@ And... on with the rest of the list
 	height={1000}
 />
 
-- Factorio: Space Exploration
-- Kingdoms of the Dump?
-- Golden Sun
-- Chibi-Robo?
-- Kirby's Adventure
-- Blue Prince
 - Bomb Rush Cyberfunk?
-- Dicevaders?
-- Everything is Crab?
 
 ## Final Thoughts
 
@@ -374,6 +449,16 @@ What a great year for games.
 I had a ton of fun with so many of the games I played this year, and I _barely_ got to the big releases.
 Basically anything in the top TODO are things I would happily recommend.
 
-I got a [Retroid Pocket Flip 2](https://retrocatalog.com/retro-handhelds/retroid-pocket-flip-2-sd865) this year (not sponsored I swear), and It's really rekindled my love of retro games.
-I'm not sure I'd recommend this specific object to everyone, but I _do_ recommend getting one of these emulator boxes.
-At my age, I get the nostalgia of carrying around a console in my back pocket, and emulating retro games is way better than almost anything you can get on your phone these days.
+I got a [Retroid Pocket Flip 2](https://retrocatalog.com/retro-handhelds/retroid-pocket-flip-2-sd865) this year (not sponsored I swear), and it's really rekindled my love of retro games.
+I'm not sure I'd recommend this specific object to everyone, but I _do_ recommend getting one of these android/linux emulator boxes.
+As we all try to [move away from content vortices on our phones](https://xkcd.com/3338/), I'd be happy to see the humble pocket video game console make a comback.
+Emulated retro games are better than 99% of the stuff on the app stores anyway.
+
+I also greatly enjoyed [Archipelago](https://archipelago.gg/) this year.
+Archipelago is a generic framework that enables cross-game item/location randomization, so opening a chest in Zelda might send double jump to Hollow Knight.
+There are a ton of supported games out there, including many of the games up there on my list.
+I played a lot of these randomizers, both solo and in groups.
+They're a great way to get [more fun out of games you can't quite put down](/articles/tetris-why-gm).
+
+That's all I've got for now.
+Play something new, or play something old, and I hope everyone has a great 2027 :)
