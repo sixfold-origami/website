@@ -13,9 +13,7 @@ import spo from './spo.jpg';
 import billsMustBePaid from './billsMustBePaid.jpg';
 import queensDomain from './queensDomain.jpg';
 import combolands from './combolands.jpg';
-import dicevaders from './dicevaders.jpg';
 import ftl from './ftl.jpg';
-import mio from './mio.jpg';
 import gameDevTycoon from './gameDevTycoon.jpg';
 import everythingIsCrab from './everythingIsCrab.jpg';
 import factorio from './factorio.jpg';
@@ -54,9 +52,7 @@ module.exports = {
 	billsMustBePaid,
 	queensDomain,
 	combolands,
-	dicevaders,
 	ftl,
-	mio,
 	gameDevTycoon,
 	everythingIsCrab,
 	factorio,
