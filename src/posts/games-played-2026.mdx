@@ -50,7 +50,7 @@ import GameCard from '@/components/gameCard/GameCard';
 import FireText from '@/components/common/FireText';
 
 Taking inspiration from Coney's [Games In Current Year](https://www.youtube.com/playlist?list=PLKIT4w6Pc8mSeb-NBeBv40CR4XsC6f9MF) videos, I'm doing a roundup of every game I had the joy or misfortune of playing in 2026!
-This isn't based on what released in 2026, it's what *I played* this past year, with an extremely short and punchy review of each.
+This isn't based on what released in 2026, it's what *I played* this past year, with an extremely short "goods/bads" review of each.
 
 I hope you have as much fun reading them as I had writing them!
 
@@ -61,7 +61,7 @@ Starting with the bottom and going to the top... first up is the highly coveted 
 	gameName="Game Dev Tycoon"
 	negatives={[
 		"Ironically not a well designed game",
-		"Gameplay mostly devolves to guesswork around what combinations the game likes",
+		"Gameplay mostly devolves to guesswork for which genre combinations the game likes",
 		"I wanted a bit of retro nostalgia and it didn't deliver that either"
 	]}
 	imgSrc={gameDevTycoon}
@@ -114,7 +114,7 @@ And... on with the rest of the list
 <GameCard
 	rank={31}
 	gameName="Hollow Knight: Silksong"
-	positives={["The combat is tight and the story is good"]}
+	positives={[<>It's beautiful, and it's a fresh remix of mechanics I <i>loved</i> in HK</>]}
 	negatives={["This game is too hard to be enjoyed by nomal people"]}
 	imgSrc={silksong}
 	width={460}
@@ -145,7 +145,7 @@ And... on with the rest of the list
 	rank={28}
 	gameName="Bills Must Be Paid"
 	positives={["The visceral satisfaction of smashing the piggies cannot be overstated"]}
-	negatives={["The roguelike and skill tree elements suck up a lot of complexity budget without adding much"]}
+	negatives={["The roguelike elements suck up a lot of complexity budget without adding much"]}
 	imgSrc={billsMustBePaid}
 	width={460}
 	height={215}
@@ -195,7 +195,7 @@ And... on with the rest of the list
 	rank={23}
 	gameName="FTL: Faster Than Light"
 	positives={[<>This game is more board game like than actual board game ports and <i>that is a good thing</i></>]}
-	negatives={["The weapon and system balance has a tendency to push all runs towards the same handful of local optima"]}
+	negatives={["The weapon and system balance has a tendency to push all runs toward the same few local optima"]}
 	imgSrc={ftl}
 	width={460}
 	height={215}
@@ -255,7 +255,7 @@ And... on with the rest of the list
 <GameCard
 	rank={17}
 	gameName="Kirby's Adventure"
-	positives={["This is the first game where kirby actually gets his copy ability and it's pretty fun!"]}
+	positives={["This is the first game where kirby actually gets his copy ability, and it's pretty fun!"]}
 	negatives={["Doesn't stand out much compared to later entries in the series"]}
 	imgSrc={ka}
 	width={1920}
@@ -266,7 +266,7 @@ And... on with the rest of the list
 	rank={16}
 	gameName="Pictopix"
 	positives={["Nonograms are like pizza :)"]}
-	negatives={["It is objectively very well made but it just doesn't quite have the sauce"]}
+	negatives={["It is objectively very well made, but it just doesn't quite have the sauce"]}
 	imgSrc={pictopix}
 	width={460}
 	height={215}
@@ -295,7 +295,7 @@ And... on with the rest of the list
 <GameCard
 	rank={13}
 	gameName="osu!"
-	positives={["The best rhythm game of all time is completely free and anyone can make songs for it"]}
+	positives={["The rhythm mechanics are excellent, it's completely free, and anyone can make songs for it"]}
 	negatives={["Ow fuck my hand hurts"]}
 	imgSrc={osu}
 	width={1024}
@@ -306,7 +306,7 @@ And... on with the rest of the list
 	rank={12}
 	gameName="The Legend of Zelda: Ocarina of Time (Remake)"
 	positives={["It sure is pretty"]}
-	negatives={[<>Comparing to ALTTP, I can really feel where it trades open exploration for narrative. The story <i>is</i> good, but I can feel what was lost.</>]}
+	negatives={["The dungeons are kinda formulaic and \"streamlined\", especially compared to ALTTP"]}
 	imgSrc={ootRemake}
 	width={960}
 	height={540}
@@ -336,7 +336,7 @@ And... on with the rest of the list
 	rank={9}
 	gameName="Warhammer 40,000: Boltgun"
 	positives={[<>Having a dedicated button to hurl insults at heretics is <i>funny</i></>]}
-	negatives={["It's just a touch too boomer for my shooter. Having to re-find your weapons on quitout is annoying."]}
+	negatives={["It's just a touch too boomer for my shooter. Having to re-find your weapons on quitout is kinda annoying."]}
 	imgSrc={boltgun}
 	width={460}
 	height={215}
@@ -396,6 +396,16 @@ And... on with the rest of the list
 
 <GameCard
 	rank={3}
+	gameName="Luigi's Mansion"
+	positives={["They really get a lot of mileage out of vacuum based gameplay"]}
+	negatives={["I never quite figured out how to capture the boos consistently"]}
+	imgSrc={luigisMansion}
+	width={2000}
+	height={1000}
+/>
+
+<GameCard
+	rank={2}
 	gameName="Slay the Spire II"
 	positives={["It's the sequel to possibly the greatest video game of all time"]}
 	negatives={["It's the sequel to possibly the greatest video game of all time"]}
@@ -404,35 +414,20 @@ And... on with the rest of the list
 	height={215}
 />
 
-<GameCard
-	rank={2}
-	gameName="Queen's Domain"
-	positives={[
-		"PERFECT exploration pacing; enticing without being overwhelming or confusing",
-		<>This feels like a better sequel to ALTTP than OoT is and I'm <i>not kidding</i></>
-	]}
-	negatives={["I only just found this one, so I haven't played it that much yet. It'll probably be GOTY next year."]}
-	imgSrc={queensDomain}
-	width={460}
-	height={215}
-/>
-
 And the best game I played in 2026 is...
 
 <GameCard
 	rank={1}
-	gameName="Luigi's Mansion"
+	gameName="Queen's Domain"
 	positives={[
-		"They really get a lot of mileage out of vacuum based gameplay",
-		"Luigi has so much character and expression",
-		"A delightful little puzzle exploration experience",
+		"I think this might have the strongest level design of any game I have played",
+		"PERFECT exploration pacing: enticing without being overwhelming or confusing",
+		<>This feels like a better sequel to Dark Souls than either DS2 or DS3 and I'm <i>not kidding</i></>,
 	]}
-	imgSrc={luigisMansion}
-	width={2000}
-	height={1000}
+	imgSrc={queensDomain}
+	width={460}
+	height={215}
 />
-
-- Bomb Rush Cyberfunk?
 
 ## Final Thoughts
 
@@ -447,7 +442,7 @@ I'm not sure I'd recommend this specific object to everyone, but I _do_ recommen
 As we all try to [move away from content vortices on our phones](https://xkcd.com/3338/), I'd be happy to see the humble pocket video game console make a comback.
 Emulated retro games are better than 99% of the stuff on the app stores anyway.
 
-I also greatly enjoyed [Archipelago](https://archipelago.gg/) this year.
+I also greatly enjoyed [Archipelago](https://archipelago.gg/) randomizers this year.
 Archipelago is a generic framework that enables cross-game item/location randomization, so opening a chest in Zelda might send double jump to Hollow Knight.
 There are a ton of supported games, including many of the games up there on my list!
 I played a lot of these randomizers, both solo and in groups.
